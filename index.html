@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina Inicial</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="stylr1.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Bem-vindo, Aos Arquivos GD</h1>
+        </div>
+     
+        <!---Checkbox escondido que controla o menu-->
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+        <label for="menu-toggle" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <!--Menu de navegação-->
+        <nav class="menu">
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Serviços</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="centro">
+        <h2 >Projetos</h2>
+    </div>
+    
+    <details>
+        <summary>Menus</summary>
+        <details>
+            <summary>Menu Hambúrguer</summary>
+                <div class="projeto">
+                    <h2>Menu Hambúrguer</h2>
+                    <div class="caixas">
+                            <div class="caixa html">
+                                <h3>Html</h3> 
+                                <p>Estrutura base do menu hambúrguer</p>
+                                <pre><code>
+&lt;header&gt;
+  &lt;input type="checkbox" id="menu-toggle" class="menu-checkbox"&gt;
+  &lt;label for="menu-toggle" class="hamburger"&gt;
+    &lt;span&gt;&lt;/span&gt;
+    &lt;span&gt;&lt;/span&gt;
+    &lt;span&gt;&lt;/span&gt;
+  &lt;/label&gt;
+  &lt;nav class="menu"&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="#"&gt;Início&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#"&gt;Sobre&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;                       
+                                </code></pre>
+                            </div>
+                            <div class="caixa css">
+                                <h3>CSS</h3>
+                                <p>Estilos e animação do botão e do menu.</p>
+                                <pre><code>
+.menu {
+  display: none;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+}
+.menu-checkbox:checked + .hamburger + .menu {
+  display: flex;
+}
+.hamburger span {
+  background: #fff;
+  height: 3px;
+  border-radius: 2px;
+}
+                                </code></pre>
+                            </div>
+                    </div>
+             </div>
+        </details>
+
+        <details>
+            <summary>Menu Horizontal</summary>
+                <div class="projeto">
+                    <h2>Menu Horizontal</h2>
+                    <div class="caixas">
+                        <div class="caixa html">
+                            <h3>Html</h3>
+                            <p>Estrutura base do menu horizontal</p>
+
+                        </div>
+                        <div class="caixa css">
+                            <h3>CSS</h3>
+                            <p>stilos e animação do botão e do menu.</p>
+                        </div>
+                    </div>
+                </div>
+        </details>
+
+        <details>
+            <summary>Menu Vertical</summary>
+               <div class="projeto">
+                    <h2>Menu Vertical</h2>
+                    <div class="caixas">
+                        <div class="caixa html">
+                            <h3>Html</h3>
+                            <p>Estrutura base do menu vertical</p>
+
+                        </div>
+                        <div class="caixa css">
+                            <h3>CSS</h3>
+                            <p>stilos e animação do botão e do menu.</p>
+                        </div>
+                    </div>
+                </div>
+        </details>
+    </details>
+    <details class="caixa2" >
+        <summary>Rotas Flask</summary>
+            <div class="fundo">
+                <div class="projeto1">
+                    <h2>Cria a rota</h2>
+                    <div class="caixas-container">
+                        <div class="caixa flask">
+                            <h3>funçao</h3>
+                        </div>
+                        <div class="caixa css1">
+                            <h3>link</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+      
+    </details>
+    
+</body>
+</html>
